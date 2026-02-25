@@ -3,7 +3,7 @@
 
 package us.dit;
 
-public class Control {
+public class Evaluation {
 
     public static void main(String[] args) {
         System.out.println(contarPalabras("IS es muy divertido"));
